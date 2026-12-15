@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+kod/07_sayfa.py
+kod/09_gelen.py
+veri/ham/
+*.csv.part

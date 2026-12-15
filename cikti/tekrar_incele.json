@@ -1,0 +1,12 @@
+{
+ "dosya": "hourly_transportation_202402.csv",
+ "satir": 16360672,
+ "tekrar": 1791237,
+ "tekrar_oran": 0.10948431702560872,
+ "durak_bos_pay": 0.6123356668968121,
+ "tekrar_oran_durak_bos": 0.10777959324722558,
+ "tekrar_oran_durak_dolu": 0.11217701553453563,
+ "gecis_pay_tekrar": 0.013383163511939848,
+ "tek_gecis_pay_tekrar_grup": 0.7464850241569532,
+ "tek_gecis_pay_tum": 0.3739797485091077
+}

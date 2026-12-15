@@ -1,0 +1,422 @@
+[
+ {
+  "ay": "202001",
+  "ad": "Ocak 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 1008336087,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/511c5034-0a1c-4c77-9831-157f30e62aee/download/hourly_transportation_202001.csv",
+  "degisti": "2024-10-24T22:18:00.338518"
+ },
+ {
+  "ay": "202002",
+  "ad": "Şubat 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 963421581,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/de831d1d-85a3-478e-8167-72223ee7ffaa/download/hourly_transportation_202002.csv",
+  "degisti": "2024-10-24T22:33:20.266876"
+ },
+ {
+  "ay": "202003",
+  "ad": "Mart 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 794156431,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/fb49c73d-f0f5-439c-ad7b-64f3494a2d9f/download/hourly_transportation_202003.csv",
+  "degisti": "2024-10-24T22:55:54.260463"
+ },
+ {
+  "ay": "202004",
+  "ad": "Nisan 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 354513774,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/75e25417-36df-4822-8a18-578f0f7a584a/download/hourly_transportation_202004.csv",
+  "degisti": "2024-10-24T23:07:17.710658"
+ },
+ {
+  "ay": "202005",
+  "ad": "Mayıs 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 389914352,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/3497a04f-5b78-44f3-8bdc-8c30ab19af88/download/hourly_transportation_202005.csv",
+  "degisti": "2024-10-24T23:19:16.629107"
+ },
+ {
+  "ay": "202006",
+  "ad": "Haziran 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 773700044,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/4f1c434d-bd1f-4937-b88f-6e2df1a85dc5/download/hourly_transportation_202006.csv",
+  "degisti": "2024-10-24T23:24:14.639875"
+ },
+ {
+  "ay": "202007",
+  "ad": "Temmuz 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 883523898,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/0fdf0efb-2ae3-4ff5-a106-0c6c7392f6d4/download/hourly_transportation_202007.csv",
+  "degisti": "2024-10-24T23:29:16.903921"
+ },
+ {
+  "ay": "202008",
+  "ad": "Ağustos 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 924409240,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/a195a42f-727a-4f1e-ad55-471306788c99/download/hourly_transportation_202008.csv",
+  "degisti": "2024-10-24T23:34:30.119352"
+ },
+ {
+  "ay": "202009",
+  "ad": "Eylül 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 936653816,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/5b3b12b7-575d-4b55-b497-62e3b544edb0/download/hourly_transportation_202009.csv",
+  "degisti": "2024-10-24T23:39:38.484233"
+ },
+ {
+  "ay": "202010",
+  "ad": "Ekim 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 971150851,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/d5b65aa8-8cf0-4034-a827-17e170894b38/download/hourly_transportation_202010.csv",
+  "degisti": "2024-10-24T23:44:51.389745"
+ },
+ {
+  "ay": "202011",
+  "ad": "Kasım 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 872476978,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/4691d5de-689e-4b0a-b5e7-5e54f893edfc/download/hourly_transportation_202011.csv",
+  "degisti": "2024-10-24T23:51:27.876793"
+ },
+ {
+  "ay": "202012",
+  "ad": "Aralık 2020 Toplu Ulaşım Verisi",
+  "boyut_meta": 751045998,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/0d822ea9-bd44-4f09-a2aa-27f1b37e4538/download/hourly_transportation_202012.csv",
+  "degisti": "2024-10-24T23:57:02.550483"
+ },
+ {
+  "ay": "202101",
+  "ad": "Ocak 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 734292566,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/004994f5-3a50-4721-8787-41d4940bdaee/download/hourly_transportation_202101.csv",
+  "degisti": "2024-10-25T13:21:32.591127"
+ },
+ {
+  "ay": "202102",
+  "ad": "Şubat 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 728756528,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/a22578e4-3c72-454b-a9e4-d843b7e649e8/download/hourly_transportation_202102.csv",
+  "degisti": "2024-10-25T13:26:49.446471"
+ },
+ {
+  "ay": "202103",
+  "ad": "Mart 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 937661284,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/ef77dde9-9e0c-4417-a939-3ca4013ef919/download/hourly_transportation_202103.csv",
+  "degisti": "2024-10-25T00:20:45.498322"
+ },
+ {
+  "ay": "202104",
+  "ad": "Nisan 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 788977980,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/7a86010b-2c38-4639-a13d-87155649b234/download/hourly_transportation_202104.csv",
+  "degisti": "2024-10-25T13:32:42.265858"
+ },
+ {
+  "ay": "202105",
+  "ad": "Mayıs 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 706793864,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/42b4a830-fee6-4765-9daf-3f3884f09b4b/download/hourly_transportation_202105.csv",
+  "degisti": "2024-10-25T13:38:56.241539"
+ },
+ {
+  "ay": "202106",
+  "ad": "Haziran 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 970011341,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/bcca29d7-cbe5-4780-b68b-df5de67799b2/download/hourly_transportation_202106.csv",
+  "degisti": "2024-10-25T13:45:12.824508"
+ },
+ {
+  "ay": "202107",
+  "ad": "Temmuz 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 1055164419,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/1e284697-669b-4bbb-bc21-aec2ee2dafea/download/hourly_transportation_202107.csv",
+  "degisti": "2024-10-25T13:51:03.044371"
+ },
+ {
+  "ay": "202108",
+  "ad": "Ağustos 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 1076111141,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/c056d29b-3caf-4122-848e-7d9cd1f10144/download/hourly_transportation_202108.csv",
+  "degisti": "2024-10-25T13:57:08.752123"
+ },
+ {
+  "ay": "202109",
+  "ad": "Eylül 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 1133157297,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/6fe61af3-3d47-4ce7-9030-928d19ee426e/download/hourly_transportation_202109.csv",
+  "degisti": "2024-10-25T14:04:15.225310"
+ },
+ {
+  "ay": "202110",
+  "ad": "Ekim 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 41507859,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/cd26deda-529f-405c-8180-4e13b1a66d26/download/hourly_transportation_202110.csv",
+  "degisti": "2023-02-28T22:52:54.757799"
+ },
+ {
+  "ay": "202111",
+  "ad": "Kasım 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 1183951834,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/816a3058-ca33-4877-b1fd-29d8f6d2106b/download/hourly_transportation_202111.csv",
+  "degisti": "2024-10-25T01:40:29.255265"
+ },
+ {
+  "ay": "202112",
+  "ad": "Aralık 2021 Toplu Ulaşım Verisi",
+  "boyut_meta": 1249191176,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/b8fbe825-b841-4186-8b53-3fde065460ac/download/hourly_transportation_202112.csv",
+  "degisti": "2024-10-25T14:21:59.004328"
+ },
+ {
+  "ay": "202201",
+  "ad": "Ocak 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1206582489,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/516997a4-d03d-4272-9fd3-ec307e9e4a91/download/hourly_transportation_202201.csv",
+  "degisti": "2024-10-25T02:00:55.858753"
+ },
+ {
+  "ay": "202202",
+  "ad": "Şubat 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1179025265,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/42e872ea-7781-44a7-996b-7c897f59b709/download/hourly_transportation_202202.csv",
+  "degisti": "2024-10-25T02:10:05.435459"
+ },
+ {
+  "ay": "202203",
+  "ad": "Mart 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1321338751,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/b9aaa06b-65f7-4c70-bf94-3ebb75cc90f3/download/hourly_transportation_202203.csv",
+  "degisti": "2024-10-25T02:16:38.884809"
+ },
+ {
+  "ay": "202204",
+  "ad": "Nisan 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1306649186,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/db0a664b-074c-4f93-b990-513c6a17bb03/download/hourly_transportation_202204.csv",
+  "degisti": "2024-10-25T02:22:20.005041"
+ },
+ {
+  "ay": "202205",
+  "ad": "Mayıs 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1380361765,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/ee754a0b-0cd5-4272-b870-2bde56a53f7a/download/hourly_transportation_202205.csv",
+  "degisti": "2024-10-25T14:32:00.300851"
+ },
+ {
+  "ay": "202206",
+  "ad": "Haziran 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1366088174,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/f705bede-76c6-4504-842e-121ef2a64ef4/download/hourly_transportation_202206.csv",
+  "degisti": "2024-10-25T14:43:15.688268"
+ },
+ {
+  "ay": "202207",
+  "ad": "Temmuz 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1304520703,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/5c3ca09e-0fbc-442f-9b05-1272aacaf4e1/download/hourly_transportation_202207.csv",
+  "degisti": "2024-10-25T14:51:01.588746"
+ },
+ {
+  "ay": "202208",
+  "ad": "Ağustos 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1357248317,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/0bf45d28-ca2e-42a2-8d84-8ff7df8ccd5f/download/hourly_transportation_202208.csv",
+  "degisti": "2024-10-25T03:01:15.340800"
+ },
+ {
+  "ay": "202209",
+  "ad": "Eylül 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1392564171,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/c5284b78-1a2c-4bb0-b7c2-00e31c999cf7/download/hourly_transportation_202209.csv",
+  "degisti": "2024-10-25T03:07:07.443368"
+ },
+ {
+  "ay": "202210",
+  "ad": "Ekim 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1459350969,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/01373a9e-7ce5-4d7a-8969-bdd8d7a1ed15/download/hourly_transportation_202210.csv",
+  "degisti": "2024-10-25T03:12:32.234333"
+ },
+ {
+  "ay": "202211",
+  "ad": "Kasım 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1414542403,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/e68869f5-8d10-4483-badd-cdec0ef3bc0e/download/hourly_transportation_202211.csv",
+  "degisti": "2024-10-25T03:18:52.991853"
+ },
+ {
+  "ay": "202212",
+  "ad": "Aralık 2022 Toplu Ulaşım Verisi",
+  "boyut_meta": 1461856937,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/22b57697-4d5c-473c-888e-cc0634e5f48b/download/hourly_transportation_202212.csv",
+  "degisti": "2024-10-25T14:59:25.645688"
+ },
+ {
+  "ay": "202301",
+  "ad": "Ocak 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1478207574,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/afc1cec1-fd43-44a9-b5c0-977d3b1d60d7/download/hourly_transportation_202301.csv",
+  "degisti": "2024-10-25T03:31:12.138203"
+ },
+ {
+  "ay": "202302",
+  "ad": "Şubat 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1303838704,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/6b430597-11fc-4d31-b0eb-c172c8e0e50d/download/hourly_transportation_202302.csv",
+  "degisti": "2024-10-25T03:36:35.968101"
+ },
+ {
+  "ay": "202303",
+  "ad": "Mart 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1518643312,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/eb32254e-3233-4ac9-ade0-cd056ccfa509/download/hourly_transportation_202303.csv",
+  "degisti": "2024-10-25T03:43:13.229830"
+ },
+ {
+  "ay": "202304",
+  "ad": "Nisan 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1501287912,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/862a4927-7d69-4a06-a74e-24f1562d438f/download/hourly_transportation_202304.csv",
+  "degisti": "2024-10-25T03:50:34.516177"
+ },
+ {
+  "ay": "202305",
+  "ad": "Mayıs 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1631797504,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/5782df57-1862-4fa2-80f2-a614254fad57/download/hourly_transportation_202305.csv",
+  "degisti": "2024-10-25T03:57:21.235701"
+ },
+ {
+  "ay": "202306",
+  "ad": "Haziran 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1549128409,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/e44351e8-d85c-49c8-abc9-d8d5c9ac34ae/download/hourly_transportation_202306.csv",
+  "degisti": "2024-10-25T04:07:00.640734"
+ },
+ {
+  "ay": "202307",
+  "ad": "Temmuz 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1575381308,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/f0c798c8-bab4-479e-841b-e82422e38e7f/download/hourly_transportation_202307.csv",
+  "degisti": "2024-10-25T04:13:48.054621"
+ },
+ {
+  "ay": "202308",
+  "ad": "Ağustos 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1601549005,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/f4bafb5a-94a0-4ae9-8024-523287649579/download/hourly_transportation_202308.csv",
+  "degisti": "2024-10-25T04:20:13.769785"
+ },
+ {
+  "ay": "202309",
+  "ad": "Eylül 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1623457391,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/b3f67274-4ebc-4453-8f6b-1dcc1b1bf008/download/hourly_transportation_202309.csv",
+  "degisti": "2024-10-25T04:26:49.113284"
+ },
+ {
+  "ay": "202310",
+  "ad": "Ekim 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1702228898,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/db5d0618-05fc-417a-9bbe-16afda910832/download/hourly_transportation_202310.csv",
+  "degisti": "2024-10-25T11:24:46.795794"
+ },
+ {
+  "ay": "202311",
+  "ad": "Kasım 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1591331729,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/5204cd4a-5679-4f23-80e9-58a1991159ad/download/hourly_transportation_202311.csv",
+  "degisti": "2024-10-25T11:32:37.738244"
+ },
+ {
+  "ay": "202312",
+  "ad": "Aralık 2023 Toplu Ulaşım Verisi",
+  "boyut_meta": 1649426327,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/2e5d434f-5992-4c84-8e2f-ff3c0ca94107/download/hourly_transportation_202312.csv",
+  "degisti": "2024-10-25T11:44:09.717755"
+ },
+ {
+  "ay": "202401",
+  "ad": "Ocak 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 1650628371,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/36f60fe4-6054-4660-88a6-bf09db0c1581/download/hourly_transportation_202401.csv",
+  "degisti": "2024-10-25T11:55:02.618115"
+ },
+ {
+  "ay": "202402",
+  "ad": "Şubat 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 1615675110,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/b6e05542-ff81-4878-a4bc-a3bd3485947e/download/hourly_transportation_202402.csv",
+  "degisti": "2024-10-25T12:02:00.234242"
+ },
+ {
+  "ay": "202403",
+  "ad": "Mart 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 1696585131,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/56c66478-6b86-406d-a751-0ef2beb02124/download/hourly_transportation_202403.csv",
+  "degisti": "2024-10-25T12:09:58.297030"
+ },
+ {
+  "ay": "202404",
+  "ad": "Nisan 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 1657549611,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/7116a2ed-ec97-47c9-9901-7d012db982e8/download/hourly_transportation_202404.csv",
+  "degisti": "2024-10-25T12:17:32.958884"
+ },
+ {
+  "ay": "202405",
+  "ad": "Mayıs 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 1814869540,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/857998e9-c051-4172-a988-757f03b1ac6c/download/hourly_transportation_202405.csv",
+  "degisti": "2024-10-25T12:30:11.469383"
+ },
+ {
+  "ay": "202406",
+  "ad": "Haziran 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 1652107134,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/e653ab7b-22d3-419a-b55d-70ec99c6c312/download/hourly_transportation_202406.csv",
+  "degisti": "2024-10-25T12:42:27.877855"
+ },
+ {
+  "ay": "202407",
+  "ad": "Temmuz 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 1747869308,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/741d920a-97b3-4a30-a855-76107217583c/download/hourly_transportation_202407.csv",
+  "degisti": "2024-10-25T12:48:54.489321"
+ },
+ {
+  "ay": "202408",
+  "ad": "Ağustos 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 291284626,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/2705d01c-4f2c-4ed3-8e6a-0a25696a5678/download/hourly_transportation_202408.csv",
+  "degisti": "2024-10-25T12:56:21.301449"
+ },
+ {
+  "ay": "202409",
+  "ad": "Eylül 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 390789532,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/4546fb79-e598-4dc7-888b-626361110e37/download/hourly_transportation_202409.csv",
+  "degisti": "2024-10-25T13:05:01.613917"
+ },
+ {
+  "ay": "202410",
+  "ad": "Ekim 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 274570733,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/ea8daee8-62e4-4c42-903f-15b5e372d902/download/hourly_transportation_202410.csv",
+  "degisti": "2024-11-04T21:15:25.063554"
+ },
+ {
+  "ay": "202411",
+  "ad": "Kasım 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 187,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/7368f923-dc2b-401a-9778-c33eb7083b27/download/hourly_transportation_202411.csv",
+  "degisti": "2024-12-04T21:14:53.616972"
+ },
+ {
+  "ay": "202512",
+  "ad": "Aralık 2024 Toplu Ulaşım Verisi",
+  "boyut_meta": 187,
+  "url": "https://data.ibb.gov.tr/dataset/a6855ce7-4092-40a5-82b5-34cf3c7e36e3/resource/ce9706cb-a0d1-4cc0-819f-791994978938/download/hourly_transportation_202512.csv",
+  "degisti": "2025-01-04T21:14:43.485513"
+ }
+]
