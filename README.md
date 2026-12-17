@@ -3,6 +3,17 @@
 İBB Açık Veri Portalı'ndaki saatlik toplu taşıma verisinin 60 aylık kaynağının hepsini (yaklaşık 69 GB, 702 milyon satır) indirip her aya aynı otomatik kalite kontrollerini uygulayan, günlük hacimde anomali arayan ve dedektörleri **bilerek bozulmuş veriyle** sınayan bir veri kalitesi hattı.
 Site sayfası: https://ozgurnurettinozturk.com/otomatik-veri-kalitesi-ve-izleme
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Veri hatları bozulduğunda çoğu zaman hata vermez: dosya gelir, pano dolar, yalnızca rakamlar yanlıştır. Bu sessiz hataları otomatik yakalamak. |
+| **Yaklaşım** | İBB'nin saatlik toplu taşıma verisinin 60 aylık dosyasının hepsini (702 milyon satır) indirip her aya on otomatik kural ve takvimi bilen bir z-skoru uyguladım; dedektörü veriyi bilerek bozarak sınadım. |
+| **Bulgu** | Altmış dosyanın ikisi boş, üçü yarım, biri yanlış adlı, biri katalogda yanlış boyutta; hiçbiri hata mesajı üretmiyor. Takvimi bilen dedektör yanlış alarmı yarıya indirdi; büyük hatalar neredeyse hep, küçük kayıplar çoğu zaman yakalanıyor. |
+| **Önerilen aksiyon** | Her yeni aylık dosya panoya girmeden önce aynı kurallardan geçirilmeli; alarm eşiği takvime göre ayarlanmalı ve dedektörün başarısı düzenli olarak bilinen hatalar eklenerek ölçülmeli. |
+<!-- /ozet -->
+
 ## Ne yapıyor?
 
 1. **İndirme ve özet** (`01_akis_ozet.py`): kaynak listesi CKAN API'den; her dosya `curl` ile indirilir ve boyutu `Content-Length` ile doğrulanır (Python'un `urllib` akışı dosyaları ~224 MB'ta hata vermeden kesiyordu). PyArrow ile 64 MB'lık parçalar halinde okunur; günlük, saatlik ve hat bazında özet ve aylık kalite raporu yazılır, ham dosya silinir.
